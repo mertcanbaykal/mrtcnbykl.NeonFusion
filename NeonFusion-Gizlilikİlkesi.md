@@ -7,8 +7,8 @@
 </p>
 
 ### Bilgi Toplama ve Kullanma  
-Yerelleştirme dışında herhangi bir kişisel bilgi toplanmaz ya da kullanılmaz. Yerelleştirme için bile, veriler saklanmaz ya da paylaşılmaz. Tüm süreç, kullanıcı deneyimini iyileştirmek için yerel aygıtta gerçekleşir.
-- **Yerelleştirme:** Oyun; aygıt dilini denetleyerek var olan seçenekler arasından oyun dilini ayarlar.
+Oyun, yerelleştirme dışında herhangi bir kişisel bilgi toplamaz ya da kullanmaz; yerelleştirme için kullandığı bilgileri ise saklamaz ya da paylaşmaz. Tüm süreç, kullanıcı deneyimini iyileştirmek için yerel aygıtta gerçekleşir.
+- **Yerelleştirme:** Oyun, aygıt dilini denetleyerek var olan seçenekler arasından oyun dilini ayarlar. Bu işlem, yalnızca oyun kurulduktan sonraki ilk başlatma sırasında ya da yerel aygıta yazılmış kullanıcı verileri silindikten sonraki ilk başlatma sırasında gerçekleşir.
     - Unity Technologies'in bu süreçle ilgili onaylı belgeleri:
        - [Unity Scripting API - SystemLanguage](https://docs.unity3d.com/6000.3/Documentation/ScriptReference/SystemLanguage.html)
        - [Unity Scripting API - Application.systemLanguage](https://docs.unity3d.com/6000.3/Documentation/ScriptReference/Application-systemLanguage.html)
