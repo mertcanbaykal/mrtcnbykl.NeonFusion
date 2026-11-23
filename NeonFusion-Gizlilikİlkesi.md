@@ -25,7 +25,7 @@ Yerelleştirme dışında herhangi bir kişisel bilgi toplanmaz ya da kullanılm
 - Kullanıcıların oyun içerisinden, *Google Play* ya da *App Store* hizmetleri aracılığıyla tanıtıları kaldırma özelliği bedelini ödeyerek oyundaki tanıtıları kaldırma seçeneği vardır.
 
 ### Gizlilik İlkesindeki Değişiklikler
-Gizlilik ilkemizi zaman zaman güncelleyebiliriz. Bu nedenle, herhangi bir değişiklik olup olmadığını görmek için bu sayfayı düzenli aralıklarla incelemeniz önerilir. Değişiklikler, bu sayfada yayımlandıktan hemen sonra yürürlüğe girer.
+Bu gizlilik ilkesi zaman zaman güncellenebilir. Bu nedenle, herhangi bir değişiklik olup olmadığını görmek için bu sayfayı düzenli aralıklarla incelemeniz önerilir. Değişiklikler, bu sayfada yayımlandıktan hemen sonra yürürlüğe girer.
 
 ### İletişim  
 Herhangi bir sorunuz ya da kaygınız varsa ***mrtcnbykl@gmail.com*** adresinden iletişime geçebilirsiniz.
