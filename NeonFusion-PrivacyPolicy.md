@@ -24,6 +24,11 @@ The game does not collect or use any personal information other than for localiz
 - This game has advertisements. The advertisements are provided by *Google AdMob* and *Unity Ads* services using *Unity LevelPlay: Ad Mediation Platform*.
 - In the game, users have the option to remove ads from the game by paying the ad removal feature fee through *Google Play* or *App Store*.
 
+### Cyberpunk Survivor - Steam Button
+- On the promotional page for the computer game titled “Cyberpunk Survivor”, there is a button that redirects users to the Steam page, allowing them to view detailed information about the game. When the button with the description "*View on Steam*" and with the logo and the name STEAM is selected, it redirects to the following link:
+    - Cyberpunk Survivor - Steam
+      - [https://store.steampowered.com/app/4866450/Cyberpunk_Survivor/](https://store.steampowered.com/app/4866450/Cyberpunk_Survivor/)
+
 ### Changes to the Privacy Policy  
 This privacy policy may be updated from time to time. Thus, you are advised to review this page periodically for any changes. These changes are effective immediately, after they are posted on this page.
 
