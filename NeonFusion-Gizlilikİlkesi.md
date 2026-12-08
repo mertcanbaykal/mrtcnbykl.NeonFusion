@@ -25,7 +25,7 @@ Oyun, yerelleştirme dışında herhangi bir kişisel bilgi toplamaz ya da kulla
 - Kullanıcıların oyun içerisinden, *Google Play* ya da *App Store* hizmetleri aracılığıyla tanıtıları kaldırma özelliği bedelini ödeyerek oyundaki tanıtıları kaldırma seçeneği vardır.
 
 ### Cyberpunk Survivor - Steam Düğmesi
-- "Cyberpunk Survivor" adlı bilgisayar oyununun tanıtım sayfasında, Steam sayfasına yönlendirerek oyunun ayrıntılı görüntülenmesini olanaklı kılan bir düğme bulunur. "*Steam üzerinden görüntüle*" açıklamalı, STEAM adlı ve simgeli bu düğmenin seçilmesi durumunda yönlendirdiği bağlantı:
+- "Cyberpunk Survivor" adlı bilgisayar oyununun tanıtım sayfasında, Steam sayfasına yönlendirerek oyunun ayrıntılı görüntülenmesini olanaklı kılan bir düğme bulunur. "*Steam'de görüntüle*" açıklamalı, STEAM adlı ve simgeli bu düğmenin seçilmesi durumunda yönlendirdiği bağlantı:
     - Cyberpunk Survivor - Steam
       - [https://store.steampowered.com/app/4866450/Cyberpunk_Survivor/](https://store.steampowered.com/app/4866450/Cyberpunk_Survivor/)
 
